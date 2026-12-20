@@ -1,0 +1,4 @@
+interface:
+  display_name: "园林建筑设计与制图"
+  short_description: "从场地与设计任务书生成园林建筑方案、可编辑 CAD、三维模型和 A3 图册"
+  default_prompt: "用 $design-garden-cad 解析我的任务书，完成庭园建筑布局、指标复核和 A3 出图。"
